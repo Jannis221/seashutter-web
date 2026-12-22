@@ -40,6 +40,7 @@ Email: <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#99;&#111;&#109;&#109;&
 <h3>3.6 Legal basis and deletion</h3>
 <p>This processing provides the features you ask for (Art. 6(1)(b) GDPR, Section 25(2) no. 2 of the German TDDDG). The app only accesses photos, videos, audio files and location with your permission, which you can withdraw in your device settings at any time.</p>
 <p>The data stays on your device until you delete it in the app or uninstall the app. Edited photos and videos in your gallery remain until you delete them yourself.</p>
+<p>Drafts of community posts stay on your device only, until you share or delete them.</p>
 <h2>4. Internet connections without an account</h2>
 <ul>
 <li><strong>Home page, reading the community, recognition model:</strong> the app loads these from our server at Supabase in Frankfurt, Germany (see section 5.3).</li>
@@ -54,21 +55,22 @@ Email: <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#99;&#111;&#109;&#109;&
 <h3>5.1 Data we process</h3>
 <ul>
 <li><strong>Account:</strong> email address or the identifier of your Google or Apple account, chosen language, sign-in time and your consent to the terms of use and community guidelines.</li>
-<li><strong>Profile (public):</strong> name, handle, profile picture, text about you, number of posts and followers.</li>
-<li><strong>Posts (public):</strong> photos and videos, text, dive site and region, species, camera and, if you choose, your setup or a dive with date, depth, duration, temperature, visibility and depth profile. The app does not share buddy, notes or time of day.</li>
+<li><strong>Profile (public):</strong> name, handle, profile picture (without metadata), text about you, number of posts and followers.</li>
+<li><strong>Posts (public, or for accepted followers only if your profile is private):</strong> photos and videos, text, dive site and region, species, camera and, if you choose, your setup or a dive with date, depth, duration, temperature, visibility and depth profile. The app does not share buddy, notes or time of day.</li>
 <li><strong>Place:</strong> we store a post's coordinates rounded to about 1 km. Before uploading, the app removes metadata from photos and the location from videos.</li>
 <li><strong>Suggestions:</strong> if you suggest a dive site or region, we store what you enter with its exact position. We receive an email about it that includes your handle.</li>
-<li><strong>Activity:</strong> likes, comments, followed and blocked profiles.</li>
-<li><strong>Reports and moderation:</strong> your reports, decisions about posts with reasons, and the result of the automatic image check.</li>
+<li><strong>Private profile:</strong> if you set your profile to private, only followers you have accepted see your posts. Your name, handle, profile picture, text about you and the numbers in your profile stay public. We store requests until you answer them or they are withdrawn.</li>
+<li><strong>Activity:</strong> likes, comments, saved posts (visible only to you), followed and blocked profiles.</li>
+<li><strong>Reports and moderation:</strong> your reports about posts and profiles, decisions with reasons, and the result of the automatic image check.</li>
 </ul>
 <h3>5.2 Automatic image check</h3>
-<p>Before uploading, the app checks every image, or a preview frame for videos, for sexual content on your device. If an image is flagged, the result is uploaded with it and the post stays hidden until a person has reviewed it. The machine never decides alone.</p>
+<p>Before uploading, the app checks every image, or a preview frame for videos, for sexual content on your device. If an image is flagged, the result is uploaded with it and the post stays hidden until a person has reviewed it. So the machine never decides about posts alone. The app does not accept a flagged profile picture; you can then choose another one.</p>
 <h3>5.3 Who receives the data</h3>
 <ul>
 <li><strong>Supabase</strong> runs our database, sign-in and file storage as our processor. The data is stored in a data centre in Frankfurt, Germany (Amazon Web Services). Where it can be accessed from outside the EU, the EU standard contractual clauses apply. More: <a href="https://supabase.com/legal/dpa">https://supabase.com/legal/dpa</a></li>
 <li><strong>STRATO GmbH</strong>, Otto-Ostrowski-Straße 7, 10249 Berlin, Germany, sends and receives our email, including sign-in codes. More: <a href="https://www.strato.de/agb/avv/">https://www.strato.de/agb/avv/</a></li>
 <li><strong>Google or Apple:</strong> if you sign in with them, the provider learns that you are signing in to Seashutter. We receive an identifier and the details you release, for example your email address.</li>
-<li><strong>The public:</strong> everyone can see profiles and posts, even without an account. Others can save them.</li>
+<li><strong>The public:</strong> everyone can see profiles and posts, even without an account. Only followers see the posts of a private profile. Others can save them.</li>
 </ul>
 <h3>5.4 Legal bases</h3>
 <ul>
@@ -78,9 +80,9 @@ Email: <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#99;&#111;&#109;&#109;&
 <h3>5.5 How long we keep data</h3>
 <ul>
 <li>We keep posts, comments and likes until you delete them or your account.</li>
-<li>If we remove a post, we delete its images and videos. We keep the decision and its reasons for as long as we need them for appeals, at most until you delete your account.</li>
+<li>If we remove a post or profile picture, we delete the files. We keep the decision and its reasons for as long as we need them for appeals, at most until you delete your account.</li>
 <li>Approved dive sites and regions you suggested stay in the shared list. Once you delete your account, we no longer store who suggested them.</li>
-<li><strong>Deleting your account:</strong> in the app's Community section under Profile → Account → "Delete account". This deletes your account, profile, posts, comments, likes and follows. The provider's backups may still contain data for a short time.</li>
+<li><strong>Deleting your account:</strong> in the app's Community section under Profile → Account → "Delete account". This deletes your account, profile, posts, drafts, comments, likes, saved posts and follows. The provider's backups may still contain data for a short time.</li>
 </ul>
 <h2>6. This website</h2>
 <p>This website is hosted on GitHub Pages (GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA). When you visit it, GitHub processes your IP address to deliver the page and protect the service (Art. 6(1)(f) GDPR). Data may be transferred to the USA. We set no cookies ourselves, embed no third-party content and do not analyse visits. More: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement</a></p>
@@ -92,7 +94,7 @@ Email: <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#99;&#111;&#109;&#109;&
 <p>You can also complain to a data protection authority, for example where you live.</p>
 <h2>9. Changes</h2>
 <p>When the app changes, we update this policy. The current version is always on this page.</p>
-<p class="date">Last updated: 21 December 2026</p>
+<p class="date">Last updated: 22 December 2026</p>
 </main>
 <footer><nav><a href="/privacy" aria-current="page">Privacy</a><a href="/terms">Terms</a><a href="/community-guidelines">Community guidelines</a><a href="/impressum">Legal notice</a></nav></footer>
 </body>
