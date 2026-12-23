@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src https://pssppnqywufumjajotnp.supabase.co; img-src 'self' https://pssppnqywufumjajotnp.supabase.co; media-src https://pssppnqywufumjajotnp.supabase.co; base-uri 'none'; form-action 'none'">
+<title>Moderation – Seashutter</title>
+<link rel="icon" href="/icon.png">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/moderation.css">
+</head>
+<body>
+<header><a href="/" class="logo"><picture><source srcset="/logo-dunkel.png" media="(prefers-color-scheme: dark)"><img src="/logo-hell.png" alt="Seashutter" height="32"></picture></a></header>
+<main>
+<h1 id="title" tabindex="-1">Moderation</h1>
+<p id="message" role="status">Wird geladen …</p>
+<button id="retry" type="button" hidden>Erneut versuchen</button>
+<div id="case" hidden></div>
+<form id="form" hidden>
+<fieldset>
+<legend>Entscheidung</legend>
+<div id="choices"></div>
+</fieldset>
+<fieldset id="extras" hidden></fieldset>
+<div id="reasoning" hidden>
+<label for="statement">Begründung an das Mitglied</label>
+<textarea id="statement" rows="5" maxlength="1000"></textarea>
+<p class="hint">Das Mitglied liest diesen Text in der App. Nenne nicht, wer gemeldet hat.</p>
+</div>
+<p id="effect" class="hint"></p>
+<p id="problem" class="problem" role="alert"></p>
+<button id="submit" type="submit">Entscheidung absenden</button>
+</form>
+<noscript><p>Diese Seite braucht JavaScript. Entscheiden geht auch in der App unter Community → Moderation.</p></noscript>
+</main>
+<script src="/moderation.js"></script>
+</body>
+</html>
