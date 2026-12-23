@@ -17,84 +17,133 @@
 <h2>1. Who is responsible?</h2>
 <p>Name and address will be added before the app is released.<br />
 Email: <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#99;&#111;&#109;&#109;&#117;&#110;&#105;&#116;&#121;&#64;&#115;&#101;&#97;&#115;&#104;&#117;&#116;&#116;&#101;&#114;&#46;&#97;&#112;&#112;">&#99;&#111;&#109;&#109;&#117;&#110;&#105;&#116;&#121;&#64;&#115;&#101;&#97;&#115;&#104;&#117;&#116;&#116;&#101;&#114;&#46;&#97;&#112;&#112;</a></p>
-<p>We have not appointed a data protection officer because we are not required to.</p>
+<p>You can reach us at this email address with any question about data protection. We have not appointed a data protection officer because we are not required to.</p>
 <h2>2. The short version</h2>
 <ul>
 <li>Photo editing, video editing, the dive log and gear work <strong>without an account</strong>. Your photos, videos and log entries stay on your device unless you share them yourself.</li>
-<li>You only need an account to share, like, comment or follow in the community. We then store the data listed in section 5 in Frankfurt, Germany.</li>
-<li>The app contains <strong>no ads and no analytics or tracking tools</strong>.</li>
-<li>The app loads some content from the internet: maps, the home page, the community and, if you want it, animal recognition. The servers involved see your IP address.</li>
+<li>You only need an account to take part in the community. We then store the data listed in section 5 in Frankfurt, Germany.</li>
+<li>We show <strong>no ads</strong>, sell no data and do not analyse how you use the app. Only if you translate texts with Google does Google receive technical data about the use of that feature (section 4.3).</li>
+<li>The app loads some content from the internet: the home page, maps, dive sites, the community and, if you want it, animal recognition. The servers involved see your IP address.</li>
 </ul>
 <h2>3. What the app processes on your device</h2>
-<h3>3.1 Photos, videos and music</h3>
-<p>If you allow it, the app shows your photos and videos so you can edit them and match them to dives. For music in video edits it also asks for audio files. You can grant access to selected photos and videos only.</p>
+<p>The data in this section stays on your device. We cannot see it.</p>
+<h3>3.1 Photos, videos and camera</h3>
+<p>If you allow it, the app shows your photos and videos so you can edit them and match them to dives. You can grant access to selected photos and videos only. If you take a photo or video from within the app, it opens your device's camera and saves the recording to your gallery.</p>
 <p>The app reads the capture time, camera model and, if present, the location (GPS) from these files. It uses them to match photos to dives and keeps them in edited copies. Edited photos and videos are saved as new files in your gallery. Originals stay unchanged.</p>
 <h3>3.2 Dive log</h3>
-<p>Dives you enter or import from dive computer files are stored on your device, for example date, depth, duration, dive site with coordinates, notes and the photos and videos that belong to a dive.</p>
+<p>Dives you enter or import from dive computer files are stored on your device, for example date, depth, duration, dive site with coordinates, buddy, notes and the photos and videos that belong to a dive.</p>
 <h3>3.3 Gear and settings</h3>
 <p>Saved setups, favourites, language and settings are stored on your device. To suggest your phone as a camera, the app reads its model name and compares it with a list inside the app.</p>
 <h3>3.4 Approximate location</h3>
-<p>When you share something, the app may ask for your approximate location so it can list nearby regions first. The comparison happens on your device. The location is neither stored nor sent to us. Everything else works without this permission.</p>
+<p>If you tap "Show regions near me" when sharing, the app asks for your approximate location so it can list matching regions first. Once you have allowed this, it also uses the location later when you open the selection. The comparison happens on your device. The location is neither stored nor sent to us. Everything else works without this permission.</p>
 <h3>3.5 Animal recognition</h3>
-<p>If you tap automatic animal recognition, the app analyses the photo on your device. The photo does not leave your device for this. The first time, the app downloads the recognition model from our server (see section 4).</p>
-<h3>3.6 Legal basis and deletion</h3>
-<p>This processing provides the features you ask for (Art. 6(1)(b) GDPR, Section 25(2) no. 2 of the German TDDDG). The app only accesses photos, videos, audio files and location with your permission, which you can withdraw in your device settings at any time.</p>
-<p>The data stays on your device until you delete it in the app or uninstall the app. Edited photos and videos in your gallery remain until you delete them yourself.</p>
+<p>If you tap automatic animal recognition, the app analyses the photo and, if known, the place on your device. Neither leaves your device for this. The first time, the app downloads the recognition model from our server (section 4.1).</p>
+<h3>3.6 Cached content</h3>
+<p>To be faster and load less data, the app caches downloaded content on your device:</p>
+<ul>
+<li><strong>Community images:</strong> images you view in the community, including those of private profiles you follow. After one hour, the app asks the server before showing an image whether you may still see it. If not, it deletes the image. Images that have not been loaded or confirmed for seven days are deleted the next time the app starts. If you sign out, the app deletes all of them at once.</li>
+<li><strong>Maps:</strong> when it starts, the app deletes map data older than 60 days.</li>
+<li><strong>Home page and dive sites:</strong> the version loaded last.</li>
+<li><strong>Sign-in:</strong> the key that keeps you signed in until you sign out.</li>
+</ul>
+<p>You can also clear the cache in your device settings at any time.</p>
+<h3>3.7 Drafts</h3>
 <p>Drafts of community posts stay on your device only, until you share or delete them.</p>
-<h2>4. Internet connections without an account</h2>
+<h3>3.8 Legal basis and deletion</h3>
+<p>Where this involves personal data, we process it to provide the features you ask for (Art. 6(1)(b) GDPR). Storing and reading data on your device is strictly necessary for this (Section 25(2) no. 2 of the German TDDDG). The app only accesses photos, videos, camera and location with your consent (Art. 6(1)(a) GDPR), which you can withdraw in your device settings at any time.</p>
+<p>The data stays on your device until you delete it in the app or uninstall the app. Edited photos and videos in your gallery remain until you delete them yourself.</p>
+<h2>4. Internet connections</h2>
+<h3>4.1 Our server</h3>
+<p>The app loads the home page, dive sites and regions suggested by others, the community and the recognition model from our server, which Supabase runs for us (section 6.1). The server receives your IP address, the time, technical details about the app and device and which content you request, including search terms and filters in the community. These details are kept in access logs that we can view for no more than seven days. We only use them to find errors and abuse.</p>
+<p>Legal basis: providing the feature you open (Art. 6(1)(b) GDPR) and our legitimate interest in running the service safely and reliably (Art. 6(1)(f) GDPR).</p>
+<h3>4.2 Maps</h3>
+<p>When you open a map, the app loads map data from OpenFreeMap (Hyperknot Software Kft., Petőfi Sándor utca 48., 2724 Újlengyel, Hungary). The service receives your IP address, the app's identifier and the map area shown, but no log entries. According to OpenFreeMap, it stores the IP address only when errors occur, for up to seven days, and when investigating attacks, for up to 30 days. The maps are delivered through Cloudflare. More: <a href="https://openfreemap.org/privacy/">https://openfreemap.org/privacy/</a></p>
+<p>Legal basis: providing the map (Art. 6(1)(b) GDPR).</p>
+<h3>4.3 Translating with Google</h3>
+<p>If you tap "Translate with Google" below a description, the app translates the text on your device. The text is not sent anywhere. Beforehand, the app asks whether it may download a language pack from Google.</p>
+<p>If you download it, Google (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Ireland) receives your IP address and technical data, both then and each time you use the feature: device model, operating system, app version, an installation identifier, the chosen languages, text length, duration and errors. Google uses them for diagnostics, usage analytics and improving its services. Data may reach Google LLC in the USA (section 6.6). More: <a href="https://developers.google.com/ml-kit/terms">https://developers.google.com/ml-kit/terms</a> and <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></p>
+<p>The legal basis is your consent (Art. 6(1)(a) GDPR, Section 25(1) TDDDG). You can withdraw it for the future at any time by no longer using the feature. Downloaded language packs are removed when you clear the app's data or uninstall the app.</p>
+<h3>4.4 What you pass on yourself</h3>
 <ul>
-<li><strong>Home page, reading the community, recognition model:</strong> the app loads these from our server at Supabase in Frankfurt, Germany (see section 5.3).</li>
-<li><strong>Maps:</strong> when you open a map, the app loads map data from OpenFreeMap (tiles.openfreemap.org). The service receives your IP address, the app's identifier and the map area shown, but no log entries. The app caches map data on your device. More: <a href="https://openfreemap.org/privacy/">https://openfreemap.org/privacy/</a></li>
 <li><strong>Links:</strong> when you tap a link, for example to a manufacturer, a shop, a news item or a dive site in Google Maps, your browser or the matching app opens. That provider receives your IP address and the details in the link; for Google Maps these are the dive site's coordinates. For links to shops it can be the name of the item you are looking for.</li>
-<li><strong>Sharing with other apps:</strong> if you pass on a photo or video with "Share", the app you choose receives it.</li>
-<li><strong>Device backup:</strong> if you have turned on backup to your Google account, Android may also back up the app's data. You control this in your device settings.</li>
+<li><strong>Sharing with other apps:</strong> if you pass on a photo, a video or your dive log with "Share", the app you choose receives it.</li>
+<li><strong>Device backup:</strong> if you have turned on backup with Google or Apple, app data such as your dive log may be backed up too. On Android we exclude your sign-in, community drafts and video projects. You control the backup in your device settings.</li>
 </ul>
-<p>The legal basis for loading maps and content is providing the feature you open (Art. 6(1)(b) GDPR) and our legitimate interest in running it safely and reliably (Art. 6(1)(f) GDPR).</p>
 <h2>5. Account and community</h2>
-<p>You can read the community without an account. You need one to share, like, comment and follow. You must be at least 16 years old.</p>
-<h3>5.1 Data we process</h3>
+<p>You can read the community without an account. You need one to share, like, comment, save, follow, suggest and report in the app. You must be at least 16 years old. We cannot create an account without an email address or a Google or Apple account, a name and a handle. All other details are optional.</p>
+<h3>5.1 Sign-in</h3>
 <ul>
-<li><strong>Account:</strong> email address or the identifier of your Google or Apple account, chosen language, sign-in time and your consent to the terms of use and community guidelines.</li>
-<li><strong>Profile (public):</strong> name, handle, profile picture (without metadata), text about you, number of posts and followers.</li>
-<li><strong>Posts (public, or for accepted followers only if your profile is private):</strong> photos and videos, text, dive site and region, species, camera and, if you choose, your setup or a dive with date, depth, duration, temperature, visibility and depth profile. The app does not share buddy, notes or time of day.</li>
-<li><strong>Place:</strong> we store a post's coordinates rounded to about 1 km. Before uploading, the app removes metadata from photos and the location from videos.</li>
-<li><strong>Suggestions:</strong> if you suggest a dive site or region, we store what you enter with its exact position. We receive an email about it that includes your handle.</li>
-<li><strong>Private profile:</strong> if you set your profile to private, only followers you have accepted see your posts. Your name, handle, profile picture, text about you and the numbers in your profile stay public. We store requests until you answer them or they are withdrawn.</li>
-<li><strong>Activity:</strong> likes, comments, saved posts (visible only to you), followed and blocked profiles.</li>
-<li><strong>Reports and moderation:</strong> your reports about posts and profiles, decisions with reasons, and the result of the automatic image check.</li>
+<li><strong>Account:</strong> we store your email address or the identifier of your Google or Apple account, the chosen language, when you signed in and when you agreed to the terms of use and community guidelines. There is no password.</li>
+<li><strong>Signing in with Google:</strong> Google sends us an identifier, your email address and, if set, your name and the address of your profile picture. We do not copy the name or picture into your profile.</li>
+<li><strong>Signing in with Apple:</strong> Apple sends us an identifier and, depending on your choice, your email address or a relay address.</li>
+<li><strong>Session:</strong> while you are signed in, we store the IP address and technical details about the app and device for your session so we can detect abuse.</li>
 </ul>
-<h3>5.2 Automatic image check</h3>
-<p>Before uploading, the app checks every image, or a preview frame for videos, for sexual content on your device. If an image is flagged, the result is uploaded with it and the post stays hidden until a person has reviewed it. So the machine never decides about posts alone. The app does not accept a flagged profile picture; you can then choose another one.</p>
-<h3>5.3 Who receives the data</h3>
+<h3>5.2 What others can see</h3>
 <ul>
-<li><strong>Supabase</strong> runs our database, sign-in and file storage as our processor. The data is stored in a data centre in Frankfurt, Germany (Amazon Web Services). Where it can be accessed from outside the EU, the EU standard contractual clauses apply. More: <a href="https://supabase.com/legal/dpa">https://supabase.com/legal/dpa</a></li>
-<li><strong>STRATO GmbH</strong>, Otto-Ostrowski-Straße 7, 10249 Berlin, Germany, sends and receives our email, including sign-in codes. More: <a href="https://www.strato.de/agb/avv/">https://www.strato.de/agb/avv/</a></li>
-<li><strong>Google or Apple:</strong> if you sign in with them, the provider learns that you are signing in to Seashutter. We receive an identifier and the details you release, for example your email address.</li>
-<li><strong>The public:</strong> everyone can see profiles and posts, even without an account. Only followers see the posts of a private profile. Others can save them.</li>
+<li><strong>Profile:</strong> your name, handle, profile picture (without metadata), the text about you and the number of your posts, followers and profiles you follow are always public.</li>
+<li><strong>Posts:</strong> photos and videos, text, dive site and region, species, camera and, if you choose, your setup or a dive with date, depth, duration, temperature, visibility and depth profile. The app does not share buddy, notes or time of day. We store a post's coordinates rounded to about 1 km. Before uploading, the app removes location, camera data and other metadata from the files.</li>
+<li><strong>Comments, likes and follows:</strong> comments appear with your name to everyone who can see the post. Who liked a post and who follows whom is not secret either. If one of the profiles is private, only its followers can see who follows it and whom it follows.</li>
+<li><strong>Private profile:</strong> if you set your profile to private, only followers you have accepted see your posts. The details under "Profile" stay public. We store follow requests until you answer them or they are withdrawn.</li>
+<li><strong>Dive sites and regions:</strong> if you suggest a dive site or region, or change a dive site, we store what you enter with its exact position and description. We receive an email about it that includes your handle and review the suggestion. If we approve it, everyone can see it. It stays linked to your account for as long as the account exists.</li>
 </ul>
-<h3>5.4 Legal bases</h3>
+<p>Public content can be accessed worldwide, even without an account. Others can save it or pass it on. We have no control over this.</p>
+<h3>5.3 What others cannot see</h3>
+<p>Only you can see your saved posts and blocked profiles in the app. Only your account can see notices sent to you. As the operator, we can access all data on the server, including posts of private profiles. We only do so where necessary for moderation, troubleshooting or legal obligations.</p>
+<h3>5.4 Reports and moderation</h3>
 <ul>
-<li>Account, profile, posts and activity: providing the community (Art. 6(1)(b) GDPR).</li>
-<li>Reports, moderation and image check: legal obligations under the Digital Services Act (Art. 6(1)(c) GDPR) and our legitimate interest in a safe community (Art. 6(1)(f) GDPR).</li>
+<li><strong>If you report something:</strong> you can report posts, comments and profiles. We store what you reported, the reason, your optional explanation and the time, and for profiles also the reported profile picture. We do not tell the people concerned who reported them.</li>
+<li><strong>If you are reported:</strong> a person reviews every report. Only then do we decide whether to remove a post, a comment, your profile picture or the text about you, or to suspend the account. The number of reports alone does not hide anything.</li>
+<li><strong>Decision:</strong> we store the outcome, the reasons, the time and who decided. The people concerned and those who reported get a notice in the app. If we remove a comment, we delete it together with the reports about it. Only the notice with the reasons remains.</li>
 </ul>
-<h3>5.5 How long we keep data</h3>
+<h3>5.5 Automatic image check</h3>
+<p>Before uploading, the app checks every image, or a preview frame for videos, for sexual content on your device. If an image is flagged, the result is uploaded with it and the post stays hidden until a person has reviewed it. The app does not accept a flagged profile picture; you can then choose another one.</p>
+<p>We make no decisions based solely on automated processing that have legal or similarly significant effects on you (Art. 22 GDPR). We do not build profiles of your interests either.</p>
+<h3>5.6 If others show or mention you</h3>
+<p>You may appear in other people's photos, videos, texts and comments even if you do not use Seashutter. We received this data from the member who shared it. If you do not agree with it, report the content in the app or write to <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#99;&#111;&#109;&#109;&#117;&#110;&#105;&#116;&#121;&#64;&#115;&#101;&#97;&#115;&#104;&#117;&#116;&#116;&#101;&#114;&#46;&#97;&#112;&#112;">&#99;&#111;&#109;&#109;&#117;&#110;&#105;&#116;&#121;&#64;&#115;&#101;&#97;&#115;&#104;&#117;&#116;&#116;&#101;&#114;&#46;&#97;&#112;&#112;</a>. We will review it and remove the content if it violates your rights.</p>
+<h3>5.7 Legal bases</h3>
 <ul>
-<li>We keep posts, comments and likes until you delete them or your account.</li>
-<li>If we remove a post or profile picture, we delete the files. We keep the decision and its reasons for as long as we need them for appeals, at most until you delete your account.</li>
-<li>Approved dive sites and regions you suggested stay in the shared list. Once you delete your account, we no longer store who suggested them.</li>
-<li><strong>Deleting your account:</strong> in the app's Community section under Profile → Account → "Delete account". This deletes your account, profile, posts, drafts, comments, likes, saved posts and follows. The provider's backups may still contain data for a short time.</li>
+<li>Account, profile, posts, comments and suggestions: providing the community (Art. 6(1)(b) GDPR).</li>
+<li>Reports and moderation: legal obligations under Art. 16 and 17 of the Digital Services Act (Art. 6(1)(c) GDPR) and our legitimate interest in a safe community (Art. 6(1)(f) GDPR).</li>
+<li>Image check, session data and protection against abuse: our legitimate interest in a safe community (Art. 6(1)(f) GDPR).</li>
+<li>Data about other people in posts: our legitimate interest and that of our members in exchanging views about their dives (Art. 6(1)(f) GDPR).</li>
 </ul>
-<h2>6. This website</h2>
-<p>This website is hosted on GitHub Pages (GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA). When you visit it, GitHub processes your IP address to deliver the page and protect the service (Art. 6(1)(f) GDPR). Data may be transferred to the USA. We set no cookies ourselves, embed no third-party content and do not analyse visits. More: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement</a></p>
-<h2>7. Email to us</h2>
-<p>If you write to us, we process your email address and message to answer you (Art. 6(1)(b) or (f) GDPR). We delete the message once it is dealt with, unless the law requires us to keep it.</p>
-<h2>8. Your rights</h2>
-<p>You have the right of access (Art. 15 GDPR), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18) and data portability (Art. 20).</p>
-<p><strong>You can object to processing that is based on our legitimate interest (Art. 21 GDPR).</strong> You can withdraw a permission or consent at any time for the future. Write to <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#99;&#111;&#109;&#109;&#117;&#110;&#105;&#116;&#121;&#64;&#115;&#101;&#97;&#115;&#104;&#117;&#116;&#116;&#101;&#114;&#46;&#97;&#112;&#112;">&#99;&#111;&#109;&#109;&#117;&#110;&#105;&#116;&#121;&#64;&#115;&#101;&#97;&#115;&#104;&#117;&#116;&#116;&#101;&#114;&#46;&#97;&#112;&#112;</a>.</p>
-<p>You can also complain to a data protection authority, for example where you live.</p>
-<h2>9. Changes</h2>
-<p>When the app changes, we update this policy. The current version is always on this page.</p>
-<p class="date">Last updated: 22 December 2026</p>
+<h3>5.8 How long we keep data</h3>
+<ul>
+<li><strong>Account, profile, posts, comments, likes, saved posts, followed and blocked profiles:</strong> until you delete them or your account.</li>
+<li><strong>Unconfirmed sign-in:</strong> if you never enter the code from the email, we delete your email address after 30 days.</li>
+<li><strong>Session:</strong> until you sign out or delete your account.</li>
+<li><strong>Removed posts and profile pictures:</strong> we delete the files when we make the decision, and the remaining details of the post twelve months later.</li>
+<li><strong>Reports and decisions:</strong> twelve months after the decision, so that we can handle appeals and questions. If you delete your account earlier, your report is kept until then without a link to you.</li>
+<li><strong>Notices to you:</strong> twelve months.</li>
+<li><strong>Approved dive sites and regions:</strong> they stay in the shared list. Once you delete your account, the list no longer stores who suggested them. We delete the email about a suggestion once it has been decided.</li>
+</ul>
+<p><strong>Deleting your account:</strong> in the app's Community section under Profile → Account → "Delete account". If you no longer have the app, write to us from the email address of your account. With the account we delete your profile, posts including images and videos, comments, likes, saved posts, follows, notices and reports about you. Backups may still contain data for up to seven days.</p>
+<p>We only keep data longer if the law requires it or while we need it in an individual case to settle legal claims.</p>
+<h2>6. Who receives the data</h2>
+<h3>6.1 Supabase (server)</h3>
+<p>Supabase Pte. Ltd., 65 Chulia Street #38-02/03, OCBC Centre, Singapore 049513, runs our database, sign-in and file storage as our processor (Art. 28 GDPR). The data is stored in an Amazon Web Services data centre in Frankfurt, Germany. It is delivered through Cloudflare's network. Images may be cached briefly on servers near the person viewing them, including outside the EU. For maintenance and support, Supabase may also access data from Singapore, the USA and other countries. The EU standard contractual clauses apply to this. More: <a href="https://supabase.com/legal/dpa">https://supabase.com/legal/dpa</a></p>
+<h3>6.2 STRATO (email)</h3>
+<p>STRATO GmbH, Otto-Ostrowski-Straße 7, 10249 Berlin, Germany, sends and receives our email, including sign-in codes, as our processor. More: <a href="https://www.strato.de/agb/avv/">https://www.strato.de/agb/avv/</a></p>
+<h3>6.3 Google and Apple (sign-in)</h3>
+<p>If you sign in with one of these accounts, the provider learns that you are signing in to Seashutter. The provider itself is responsible for this: Google Ireland Limited (address in section 4.3, <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>) or Apple Distribution International Limited, Hollyhill Industrial Estate, Hollyhill, Cork, Ireland (<a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a>).</p>
+<h3>6.4 The public</h3>
+<p>Section 5.2 explains what others can see.</p>
+<h3>6.5 Authorities</h3>
+<p>We only pass data to authorities and courts if we are obliged to, for example under a lawful order or where we suspect a crime that threatens people's lives or safety (Art. 18 Digital Services Act). The legal basis is Art. 6(1)(c) GDPR.</p>
+<h3>6.6 Transfers to countries outside the EU</h3>
+<p>For the USA, the European Commission has adopted an adequacy decision covering companies certified under the EU-US Data Privacy Framework (Art. 45 GDPR). Google and GitHub rely on it. For Supabase, the EU standard contractual clauses apply (Art. 46(2)(c) GDPR), including for Singapore. You can get a copy through the link in section 6.1 or from us.</p>
+<h2>7. This website</h2>
+<p>This website is hosted on GitHub Pages (GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA). When you visit it, GitHub processes and stores your IP address to deliver the page and protect the service. The legal basis is our legitimate interest in a secure, available website (Art. 6(1)(f) GDPR). We cannot influence how long GitHub stores it. We set no cookies ourselves, embed no third-party content and do not analyse visits. More: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement</a></p>
+<h2>8. Email to us</h2>
+<p>If you write to us, we process your email address and message to answer you (Art. 6(1)(b) GDPR, otherwise our legitimate interest in replying under (f)). We delete the message once it is dealt with, unless the law requires us to keep it.</p>
+<h2>9. Your rights</h2>
+<p>You have the right of access (Art. 15 GDPR), rectification (Art. 16), erasure (Art. 17), restriction of processing (Art. 18) and data portability (Art. 20). You can withdraw consent at any time for the future. Processing that took place before then remains lawful (Art. 7(3)).</p>
+<p><strong>Right to object (Art. 21 GDPR): where processing is based on our legitimate interest, you can object to it at any time on grounds relating to your particular situation.</strong></p>
+<p>Write to <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#99;&#111;&#109;&#109;&#117;&#110;&#105;&#116;&#121;&#64;&#115;&#101;&#97;&#115;&#104;&#117;&#116;&#116;&#101;&#114;&#46;&#97;&#112;&#112;">&#99;&#111;&#109;&#109;&#117;&#110;&#105;&#116;&#121;&#64;&#115;&#101;&#97;&#115;&#104;&#117;&#116;&#116;&#101;&#114;&#46;&#97;&#112;&#112;</a>. This is free of charge. We will answer within one month at the latest. We may ask you a question first to make sure the request comes from you.</p>
+<p>You can also complain to a data protection authority (Art. 77 GDPR), for example where you live.</p>
+<h2>10. Changes</h2>
+<p>When the app changes, we update this policy. The current version is always on this page. We will tell you about significant changes in the app.</p>
+<p class="date">Last updated: 23 December 2026</p>
 </main>
 <footer><nav><a href="/privacy" aria-current="page">Privacy</a><a href="/terms">Terms</a><a href="/community-guidelines">Community guidelines</a><a href="/impressum">Legal notice</a></nav></footer>
 </body>
