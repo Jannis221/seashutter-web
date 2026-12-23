@@ -38,8 +38,8 @@ function finish(title, message) {
 }
 
 const outcome = {
-  kept: 'Der Inhalt bleibt sichtbar.',
-  warned: 'Der Inhalt bleibt sichtbar, das Mitglied hat eine Verwarnung bekommen.',
+  kept: 'Der Inhalt ist sichtbar.',
+  warned: 'Der Inhalt ist sichtbar, das Mitglied hat eine Verwarnung bekommen.',
   removed: 'Der Inhalt wurde entfernt.',
 };
 
@@ -155,9 +155,12 @@ function update() {
   $('extras').hidden = d !== 'removed' || !$('extras').childElementCount;
   $('reasoning').hidden = !d || d === 'kept';
   if (!edited && d && d !== 'kept') $('statement').value = data.statements[d];
+  // Von der Bildprüfung zurückgehalten: Auch „Verwarnen“ gibt den Beitrag frei.
+  const held = data.table === 'reports' && data.actions.some((a) => a.id === 'kept' && a.label === 'Freigeben');
+  const visible = held ? 'Der Beitrag ist noch ausgeblendet und wird damit für andere sichtbar.' : 'Der Inhalt bleibt sichtbar.';
   $('effect').textContent = {
-    kept: 'Der Inhalt bleibt sichtbar. Das Mitglied erfährt nichts von der Meldung.',
-    warned: 'Der Inhalt bleibt sichtbar. Das Mitglied bekommt deine Begründung als Verwarnung.',
+    kept: `${visible} Das Mitglied erfährt nichts von der Meldung.`,
+    warned: `${visible} Das Mitglied bekommt deine Begründung als Verwarnung.`,
     removed: 'Das lässt sich nicht rückgängig machen. Das Mitglied bekommt deine Begründung.',
   }[d] || '';
   $('submit').className = d === 'removed' ? 'danger' : '';
