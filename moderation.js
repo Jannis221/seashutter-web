@@ -123,6 +123,12 @@ function choice(type, name, value, label, checked) {
 }
 
 const decision = () => document.querySelector('input[name=decision]:checked')?.value;
+// Zur Begründung gehört auch die Sperre (DSA Art. 17), wie in der App.
+const banLine = 'Dein Konto ist deshalb bis auf Weiteres für neue Beiträge und Kommentare gesperrt.';
+function withBan(text, ban) {
+  const rest = text.replaceAll(banLine, '').trim();
+  return ban ? `${rest} ${banLine}`.trim() : rest;
+}
 const extra = (id) => document.querySelector(`input[name=extra][value=${id}]`)?.checked === true;
 
 function showForm() {
@@ -155,6 +161,10 @@ function update() {
   $('extras').hidden = d !== 'removed' || !$('extras').childElementCount;
   $('reasoning').hidden = !d || d === 'kept';
   if (!edited && d && d !== 'kept') $('statement').value = data.statements[d];
+  if (d && d !== 'kept') {
+    const text = withBan($('statement').value, d === 'removed' && extra('ban'));
+    if (text !== $('statement').value.trim()) $('statement').value = text;
+  }
   // Von der Bildprüfung zurückgehalten: Auch „Verwarnen“ gibt den Beitrag frei.
   const held = data.table === 'reports' && data.actions.some((a) => a.id === 'kept' && a.label === 'Freigeben');
   const visible = held ? 'Der Beitrag ist noch ausgeblendet und wird damit für andere sichtbar.' : 'Der Inhalt bleibt sichtbar.';
