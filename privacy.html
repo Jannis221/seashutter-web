@@ -35,7 +35,12 @@ Email: <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#99;&#111;&#109;&#109;&
 <h3>3.3 Gear and settings</h3>
 <p>Saved setups, favourites, language and settings are stored on your device. To suggest your phone as a camera, the app reads its model name and compares it with a list inside the app.</p>
 <h3>3.4 Approximate location</h3>
-<p>If you tap "Show regions near me" when sharing, the app asks for your approximate location so it can list matching regions first. Once you have allowed this, it also uses the location later when you open the selection. The comparison happens on your device. The location is neither stored nor sent to us. Everything else works without this permission.</p>
+<p>If you allow it, the app uses your device's approximate location for two features. It does not ask for your precise location.</p>
+<ul>
+<li><strong>Map:</strong> it shows roughly where you are and centres on that place when it opens. The app reads the location only while the map is visible.</li>
+<li><strong>Regions near you:</strong> when sharing, matching regions are listed first if you tap "Show regions near me" or have already allowed the location. The comparison happens on your device.</li>
+</ul>
+<p>The app does not store the location and does not send it to us. However, the map loads the area shown from the internet. If that is your surroundings, the map service can infer the area you are in (section 4.2). Everything else works without this permission.</p>
 <h3>3.5 Animal recognition</h3>
 <p>If you tap automatic animal recognition, the app analyses the photo and, if known, the place on your device. Neither leaves your device for this. The first time, the app downloads the recognition model from our server (section 4.1).</p>
 <h3>3.6 Cached content</h3>
@@ -57,7 +62,7 @@ Email: <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#99;&#111;&#109;&#109;&
 <p>The app loads the home page, dive sites and regions suggested by others, the community and the recognition model from our server, which Supabase runs for us (section 6.1). The server receives your IP address, the time, technical details about the app and device and which content you request, including search terms and filters in the community. These details are kept in access logs that we can view for no more than seven days. We only use them to find errors and abuse.</p>
 <p>Legal basis: providing the feature you open (Art. 6(1)(b) GDPR) and our legitimate interest in running the service safely and reliably (Art. 6(1)(f) GDPR).</p>
 <h3>4.2 Maps</h3>
-<p>When you open a map, the app loads map data from OpenFreeMap (Hyperknot Software Kft., Petőfi Sándor utca 48., 2724 Újlengyel, Hungary). The service receives your IP address, the app's identifier and the map area shown, but no log entries. According to OpenFreeMap, it stores the IP address only when errors occur, for up to seven days, and when investigating attacks, for up to 30 days. The maps are delivered through Cloudflare. More: <a href="https://openfreemap.org/privacy/">https://openfreemap.org/privacy/</a></p>
+<p>When you open a map, the app loads map data from OpenFreeMap (Hyperknot Software Kft., Petőfi Sándor utca 48., 2724 Újlengyel, Hungary). The service receives your IP address, the app's identifier and the map area shown, but no log entries and not your location. If you have allowed the location, it is at the centre of a wide overview when the map opens. If you zoom in there or tap "My location", the map area shown is your surroundings. According to OpenFreeMap, it stores the IP address only when errors occur, for up to seven days, and when investigating attacks, for up to 30 days. The maps are delivered through Cloudflare. More: <a href="https://openfreemap.org/privacy/">https://openfreemap.org/privacy/</a></p>
 <p>Legal basis: providing the map (Art. 6(1)(b) GDPR).</p>
 <h3>4.3 Translating with Google</h3>
 <p>If you tap "Translate with Google" below a description, the app translates the text on your device. The text is not sent anywhere. Beforehand, the app asks whether it may download a language pack from Google.</p>
@@ -146,7 +151,7 @@ Email: <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#99;&#111;&#109;&#109;&
 <p>You can also complain to a data protection authority (Art. 77 GDPR), for example where you live.</p>
 <h2>10. Changes</h2>
 <p>When the app changes, we update this policy. The current version is always on this page. We will tell you about significant changes in the app.</p>
-<p class="date">Last updated: 24 December 2026</p>
+<p class="date">Last updated: 25 December 2026</p>
 </main>
 <footer><nav><a href="/privacy" aria-current="page">Privacy</a><a href="/terms">Terms</a><a href="/community-guidelines">Community guidelines</a><a href="/delete-account">Delete account</a><a href="/impressum">Legal notice</a></nav></footer>
 </body>
